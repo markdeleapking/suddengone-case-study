@@ -2,7 +2,7 @@
 
 **Everything your family will need, sealed until they need it.**
 
-[Live site](https://suddengone.com) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://suddengone.com) · [Three minute film](https://youtu.be/YDFDIaPKQfo) · Built and run by [Mark King](https://markdeleapking.com)
 
 ![SuddenGone home page](screenshots/desktop.png)
 
@@ -18,6 +18,12 @@ After a sudden death, a family has to find every account, policy and paper, usua
 - **Release that cannot be gamed.** A report needs a death certificate, human approval, independent confirmation by someone other than the reporter, and a waiting period. Any sign-in or check-in during the wait cancels it.
 - **Never presumed dead.** Silence never releases anything. Someone in hospital or out of reach can be marked "alive but can't check in", and the owner can pause for up to a year.
 - **For firms too.** Plans for advisers who look after many families, with the same release rules.
+
+## Watch it
+
+A three minute film on how a sealed file is set up and released to family.
+
+<a href="https://youtu.be/YDFDIaPKQfo"><img src="screenshots/film.jpg" alt="SuddenGone film on YouTube" width="640"></a>
 
 ## How release works
 
